@@ -10,3 +10,9 @@ const els=document.querySelectorAll('.card,.rev>*,.about>*,.band,details,.two>*'
 els.forEach(e=>e.classList.add('rv'));
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
 els.forEach(e=>io.observe(e));
+
+/* Logo: animación cada 5 segundos */
+const lg=document.querySelector('.brand img');
+if(lg){const play=()=>{lg.classList.remove('pop');void lg.offsetWidth;lg.classList.add('pop')};
+lg.addEventListener('animationend',()=>lg.classList.remove('pop'));
+setInterval(()=>{if(!document.hidden)play()},5000);window.playLogo=play}
