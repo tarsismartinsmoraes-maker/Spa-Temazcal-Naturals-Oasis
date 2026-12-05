@@ -15,7 +15,7 @@ h3{font-size:1.4rem;margin-bottom:.3rem}
 .pill{display:inline-flex;align-items:center;gap:.4rem;background:#e8eedd;color:var(--g2);padding:.35rem .9rem;border-radius:99px;font-size:.8rem;font-weight:600;margin-bottom:1.2rem}
 .btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--g2);color:#fff;padding:.85rem 1.6rem;border-radius:999px;text-decoration:none;font-weight:600;transition:.25s;border:2px solid var(--g2)}
 .btn:hover{background:var(--brown);border-color:var(--brown);transform:translateY(-2px)}
-.btn-ghost{background:transparent;color:var(--g2)}.btn-ghost:hover{background:var(--g2);border-color:var(--g2);color:#fff}
+.btn-ghost{background:transparent;color:var(--g2)}.btn-ghost:hover{background:var(--brown);border-color:var(--brown);color:#fff}
 .btn-light{background:#fff;color:var(--g2);border-color:#fff}.btn-light:hover{background:var(--gold);border-color:var(--gold);color:var(--gd)}
 .btn-sm{padding:.55rem 1.2rem;font-size:.92rem}
 /* header */
