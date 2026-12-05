@@ -1,6 +1,10 @@
 const b=document.querySelector('.burger'),m=document.getElementById('menu');
-b.addEventListener('click',()=>{const o=m.classList.toggle('open');b.setAttribute('aria-expanded',o)});
-m.addEventListener('click',e=>{if(e.target.tagName==='A'){m.classList.remove('open');b.setAttribute('aria-expanded',false)}});
+const close=()=>{m.classList.remove('open');b.setAttribute('aria-expanded','false')};
+b.addEventListener('click',e=>{e.stopPropagation();const o=m.classList.toggle('open');b.setAttribute('aria-expanded',String(o))});
+m.addEventListener('click',e=>{if(e.target.closest('a'))close()});
+window.addEventListener('hashchange',close);
+document.addEventListener('click',e=>{if(!m.contains(e.target))close()});
+addEventListener('scroll',()=>{if(m.classList.contains('open'))close()},{passive:true});
 document.getElementById('y').textContent=new Date().getFullYear();
 const els=document.querySelectorAll('.card,.rev>*,.about>*,.band,details,.two>*');
 els.forEach(e=>e.classList.add('rv'));
